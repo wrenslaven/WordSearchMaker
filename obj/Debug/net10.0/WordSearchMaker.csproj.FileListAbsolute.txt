@@ -1,0 +1,14 @@
+C:\Users\wrens\Documents\Projects\WordSearchMaker\bin\Debug\net10.0\WordSearchMaker.exe
+C:\Users\wrens\Documents\Projects\WordSearchMaker\bin\Debug\net10.0\WordSearchMaker.deps.json
+C:\Users\wrens\Documents\Projects\WordSearchMaker\bin\Debug\net10.0\WordSearchMaker.runtimeconfig.json
+C:\Users\wrens\Documents\Projects\WordSearchMaker\bin\Debug\net10.0\WordSearchMaker.dll
+C:\Users\wrens\Documents\Projects\WordSearchMaker\bin\Debug\net10.0\WordSearchMaker.pdb
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.AssemblyInfoInputs.cache
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.AssemblyInfo.cs
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.csproj.CoreCompileInputs.cache
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.dll
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\refint\WordSearchMaker.dll
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.pdb
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.genruntimeconfig.cache
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\ref\WordSearchMaker.dll
