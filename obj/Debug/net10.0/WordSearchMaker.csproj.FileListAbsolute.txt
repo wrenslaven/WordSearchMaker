@@ -12,3 +12,4 @@ C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\refint\WordS
 C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.pdb
 C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.genruntimeconfig.cache
 C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\ref\WordSearchMaker.dll
+C:\Users\wrens\Documents\Projects\WordSearchMaker\obj\Debug\net10.0\WordSearchMaker.sourcelink.json

@@ -58,8 +58,8 @@ class WordSearch(int height, int width)
         
         if(randomWordLength <= this.rowsSize && random.Next(0, 2) == 0) // Check for room to insert vertically
         {
-            int x = random.Next(0, this.colsSize);
-            int y = random.Next(0, this.rowsSize - randomWordLength); // need to subtract wordlength from the max so it doesn't go off the grid
+            int x = random.Next(0, this.colsSize - randomWordLength);
+            int y = random.Next(0, this.rowsSize); // need to subtract wordlength from the max so it doesn't go off the grid
             
             for (int i = 0; i < randomWordLength; i++)
             {
@@ -70,8 +70,8 @@ class WordSearch(int height, int width)
 
         else if(randomWordLength <= this.colsSize) // Check for room to insert horizontally
         {
-            int x = random.Next(0, this.colsSize - randomWordLength);
-            int y = random.Next(0, this.rowsSize); // need to subtract wordlength from the max so it doesn't go off the grid
+            int x = random.Next(0, this.colsSize);
+            int y = random.Next(0, this.rowsSize - randomWordLength); // need to subtract wordlength from the max so it doesn't go off the grid
             
             for (int i = 0; i < randomWordLength; i++)
             {
